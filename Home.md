@@ -1,7 +1,9 @@
 Welcome to the keggseq wiki!
 
 Package: 	keggseq
+
 Title: 		KEGG analysis and visualizing of differentially expressed genes
+
 Version: 	0.1
 Authors@R: 	person("Walid", "Korani", email = "korani@uga.edu",
                   	role = c("aut", "cre"))
